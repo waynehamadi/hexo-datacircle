@@ -1,0 +1,38 @@
+{
+  "name": "hexo-datacircle",
+  "version": "0.1.0",
+  "description": "Find the best GTM APIs. Tables of Datacircle's API scores and prices in your Hexo posts and theme, from the open API, with no key.",
+  "keywords": [
+    "hexo",
+    "hexo-plugin",
+    "hexo-tag",
+    "hexo-helper",
+    "datacircle",
+    "gtm",
+    "gtm-apis",
+    "api",
+    "api-pricing"
+  ],
+  "homepage": "https://datacircle.dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/waynehamadi/hexo-datacircle.git"
+  },
+  "bugs": "https://github.com/waynehamadi/hexo-datacircle/issues",
+  "license": "MIT",
+  "author": "Datacircle (https://datacircle.dev)",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "lib"
+  ],
+  "scripts": {
+    "test": "node tests/run.mjs"
+  },
+  "peerDependencies": {
+    "hexo": ">=7.0.0"
+  },
+  "engines": {
+    "node": ">=18.0"
+  }
+}
